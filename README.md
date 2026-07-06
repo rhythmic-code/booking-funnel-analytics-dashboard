@@ -223,6 +223,9 @@ The dataset is designed for visualization in **Tableau** or **Power BI**, enabli
 - City-wise Booking Distribution
 - Daily Conversion Trends
 
+- <img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/eed9fcf8-9043-4abd-aa26-b430e7d9a337" />
+
+
 ---
 
 # ▶️ How to Run
