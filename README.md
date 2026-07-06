@@ -224,6 +224,13 @@ The dataset is designed for visualization in **Tableau** or **Power BI**, enabli
 - Daily Conversion Trends
 
 - <img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/eed9fcf8-9043-4abd-aa26-b430e7d9a337" />
+- <img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/d750d8bf-1c01-432f-8dfa-90114b045a30" />
+- <img width="790" height="390" alt="image" src="https://github.com/user-attachments/assets/efe4be99-dc0f-4743-a5c6-ab61564c5041" />
+- <img width="988" height="390" alt="image" src="https://github.com/user-attachments/assets/ccc83c0f-cb64-41bb-8f1a-6020f1bdb235" />
+- <img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/85578f96-8f43-4417-999b-62231a5bd793" />
+
+
+
 
 
 ---
