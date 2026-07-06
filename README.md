@@ -279,4 +279,3 @@ booking-funnel-analytics-dashboard/
 
 **Rhythm Gupta**
 
-Aspiring Product Analyst | Associate Product Manager | Data Analytics Enthusiast
